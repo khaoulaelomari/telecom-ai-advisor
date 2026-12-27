@@ -1,0 +1,82 @@
+﻿operateur,client,categorie,offre,prix_dh,prix_sans_engagement_dh,data_go,debit_mbps,voix,engagement,page,note
+inwi,particulier,mobile,Forfait 4h + 2Go,49,,2,,4h,non précisé,32,
+inwi,particulier,mobile,Forfait 11Go + 1h,49,,11,,1h,non précisé,32,
+inwi,particulier,mobile,Forfait Réseaux Sociaux 2Go,49,,2,,1h,non précisé,32,réseaux sociaux illimités
+inwi,particulier,mobile,Forfait 11h + 11Go,99,,11,,11h,non précisé,32,
+inwi,particulier,mobile,Forfait 25Go + 1h,99,,25,,1h,non précisé,32,
+inwi,particulier,mobile,Forfait 18Go + 5h,99,,18,,5h,non précisé,32,
+inwi,particulier,mobile,Forfait Réseaux Sociaux 15Go,99,,15,,2h,non précisé,32,réseaux sociaux illimités
+inwi,particulier,mobile,Forfait 2h + 29Go,119,,29,,2h,non précisé,32,
+inwi,particulier,mobile,Forfait 17h + 17Go,149,,17,,17h,non précisé,32,
+inwi,particulier,mobile,Forfait 33Go + 3h,149,,33,,3h,non précisé,32,
+inwi,particulier,mobile,Forfait Illimité appels + 25Go,199,,25,,illimité national,non précisé,32,bonus 50 DH
+inwi,particulier,mobile,Forfait 44Go + 4h,199,,44,,4h,non précisé,33,
+inwi,particulier,mobile,Forfait Illimité appels + 50Go,249,,50,,illimité national,non précisé,33,bonus 25 DH
+inwi,particulier,mobile,Forfait Illimité + 100Go,499,,100,,illimité national et zone 1,non précisé,33,bonus 125 DH
+inwi,particulier,internet,Fibre 50 Mbps (3 mois) puis 20 Mbps,249,,-1,50,2h mobiles,12 mois,49,débit promotionnel pendant 3 mois
+inwi,particulier,internet,Fibre 100 Mbps (3 mois) puis 20 Mbps,349,,-1,100,3h mobiles,12 mois,49,débit promotionnel pendant 3 mois
+inwi,particulier,internet,Fibre 200 Mbps (3 mois) puis 20 Mbps,449,,-1,200,4h mobiles et zone 1,12 mois,49,débit promotionnel pendant 3 mois
+inwi,particulier,internet,Fibre 200 Mbps,649,,-1,200,6h mobiles et zone 1,12 mois,49,
+inwi,particulier,internet,ADSL xtra,149,,-1,20,fixes illimités + 2h mobiles,12 mois,51,149 DH pendant 12 mois puis 199 DH ; équipement 100 DH
+inwi,particulier,internet,i-dar Duo usage quotidien,199,,,,réception des appels,non précisé,53,à partir de
+inwi,particulier,internet,i-dar Duo appels,249,,,,2h mobiles,non précisé,53,à partir de
+inwi,particulier,internet,i-dar Duo gaming et IPTV,349,,,,3h mobiles,non précisé,53,à partir de
+inwi,particulier,internet,Internet 4G 6Go,49,,6,,,non précisé,57,
+inwi,particulier,internet,Internet 4G 15Go,99,,15,,,non précisé,57,
+inwi,particulier,internet,Internet 4G 20Go,149,,20,,,non précisé,57,
+inwi,particulier,internet,Internet 4G 30Go,199,,30,,,non précisé,57,
+inwi,particulier,internet,Internet 4G 60Go,399,,60,,,non précisé,57,
+Orange,entreprise,mobile,Orange Pro 6h,59,,6,,6h,non précisé,1,
+Orange,entreprise,mobile,Orange Pro 15h,99,,15,,15h,non précisé,1,
+Orange,entreprise,mobile,Orange Pro 22h,149,,22,,22h,non précisé,1,
+Orange,entreprise,mobile,Orange Pro 31h,199,,31,,31h,non précisé,1,
+Orange,entreprise,mobile,Illimité Pro National,199,,25,,illimité national,non précisé,1,
+Orange,entreprise,mobile,Illimité Pro National+,299,,-1,,illimité national,non précisé,1,
+Orange,entreprise,mobile,Illimité Pro Silver,399,,65,,illimité national et zone 1,non précisé,1,
+Orange,entreprise,mobile,Illimité Pro Gold,499,,-1,,illimité national et zone 1,non précisé,1,
+Orange,entreprise,mobile,Illimité Pro Premium,649,,-1,,illimité national et zone 1,non précisé,1,
+Orange,entreprise,mobile,Pro Connect 11,59,,11,,1h,non précisé,1,
+Orange,entreprise,mobile,Pro Connect 25,99,,25,,2h,non précisé,1,
+Orange,entreprise,mobile,Pro Connect 40,149,,40,,4h,non précisé,1,
+Orange,entreprise,mobile,Pro Connect 50,199,,50,,10h,non précisé,1,
+Orange,entreprise,internet,Business Box 4G+,249,,-1,12,2h30,non précisé,2,70 Go à 12 Mbps puis débit réduit le soir
+Orange,entreprise,internet,Business Box 4G Premium,349,,-1,30,10h,non précisé,2,débit jusqu’à 30 Mbps
+Orange,entreprise,internet,Business Box Fixe,249,,-1,12,2h30 mobiles,non précisé,2,
+Orange,entreprise,internet,Business Box Fixe+,349,,-1,30,10h,non précisé,2,
+Orange,entreprise,internet,Business Box Fibre 20 méga,249,,-1,20,2h,non précisé,2,"routeur 99 DH, installation 150 DH"
+Orange,entreprise,internet,Business Box Fibre 50 méga,349,,-1,50,3h,non précisé,2,installation 150 DH
+Orange,entreprise,internet,Business Box Fibre 100 méga,449,,-1,100,4h,non précisé,2,installation 150 DH
+Orange,entreprise,internet,Business Box Fibre 200 méga,649,,-1,200,6h,non précisé,2,installation 150 DH
+Maroc Telecom,entreprise,mobile,Optimis non plafonné 2400 min,205,331,30,,2400 min,12 mois,3,
+Maroc Telecom,entreprise,mobile,Optimis non plafonné 3000 min,265,415,40,,3000 min,12 mois,3,
+Maroc Telecom,entreprise,mobile,Optimis plafonné 900 min 15Go,99,155,15,,900 min,12 mois,8,
+Maroc Telecom,entreprise,mobile,Optimis plafonné 900 min 20Go,109,179,20,,900 min,12 mois,8,
+Maroc Telecom,entreprise,mobile,Optimis plafonné 1200 min 25Go,144,227,25,,1200 min,12 mois,8,
+Maroc Telecom,entreprise,mobile,Optimis plafonné 1500 min 20Go,144,227,20,,1500 min,12 mois,8,
+Maroc Telecom,entreprise,mobile,Optimis plafonné 2100 min 35Go,202,323,35,,2100 min,12 mois,8,
+Maroc Telecom,entreprise,mobile,Optimis plafonné 2400 min 30Go,205,331,30,,2400 min,12 mois,8,
+Maroc Telecom,entreprise,mobile,Optimis plafonné 3000 min 40Go,265,415,40,,3000 min,12 mois,8,
+Maroc Telecom,entreprise,mobile,Forfait exclusif 5G 600 min,129,191,30,,600 min,12 mois,8,
+Maroc Telecom,entreprise,mobile,Forfait FIE 300 min,55,83,6,,300 min,12 mois,12,
+Maroc Telecom,entreprise,mobile,Forfait FIE 660 min,75,115,11,,660 min,12 mois,12,
+Maroc Telecom,entreprise,mobile,Illimité National,191,300,30,,illimité national,12 mois,13,
+Maroc Telecom,entreprise,mobile,Illimité National et International,299,479,50,,illimité national,12 mois,13,
+Maroc Telecom,entreprise,mobile,Tout Illimité,429,719,-1,,illimité national,12 mois,14,débit réduit au-delà de 100 Go
+Maroc Telecom,entreprise,mobile,Illimité National 5G,240,372,50,,illimité national,12 mois,14,
+Maroc Telecom,entreprise,mobile,Illimité National et International 5G,325,527,70,,illimité national,12 mois,14,
+Maroc Telecom,entreprise,mobile,Tout Illimité 5G,469,779,-1,,illimité national,12 mois,15,4 Mbps au-delà de 250 Go
+Maroc Telecom,entreprise,internet,Fibre Optique 100 Mbps,400,,-1,100,,12 mois,22,mise à disposition 200 DH
+Maroc Telecom,entreprise,internet,Fibre Optique 200 Mbps,500,,-1,200,,12 mois,22,mise à disposition 200 DH
+Maroc Telecom,entreprise,internet,Fibre Optique 500 Mbps,800,,-1,500,,12 mois,22,mise à disposition 200 DH
+Maroc Telecom,entreprise,internet,Fibre Optique 1000 Mbps,1000,,-1,1000,,12 mois,22,mise à disposition 200 DH
+Maroc Telecom,entreprise,internet,ADSL Pro 8 Mb/s,149,,-1,8,,6 mois,22,
+Maroc Telecom,entreprise,internet,ADSL Pro 12 Mb/s,199,,-1,12,,6 mois,22,
+Maroc Telecom,entreprise,internet,ADSL Pro 20 Mb/s,399,,-1,20,,6 mois,22,
+Maroc Telecom,entreprise,internet,Box 4G 70Go + 1h,199,,70,,1h,non précisé,23,
+Maroc Telecom,entreprise,internet,Box 4G 90Go + 2h,350,,90,,2h,non précisé,23,
+Maroc Telecom,entreprise,internet,Box 5G 100 Mb/s,400,,,100,,12 ou 24 mois,24,
+Maroc Telecom,entreprise,internet,Box 5G 200 Mb/s,500,,,200,,12 ou 24 mois,24,
+Maroc Telecom,entreprise,internet,Data only 30Go,77,121,30,,60 min,12 mois,23,
+Maroc Telecom,entreprise,internet,Data only 60Go,149,236,60,,60 min,12 mois,23,
+Maroc Telecom,entreprise,internet,Data only 90Go,221,348,90,,60 min,12 mois,23,
+Maroc Telecom,entreprise,internet,Data only 135Go,329,519,135,,60 min,12 mois,23,

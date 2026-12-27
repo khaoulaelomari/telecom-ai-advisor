@@ -1,0 +1,4 @@
+.venv/
+.env
+base_vectorielle/
+__pycache__/
